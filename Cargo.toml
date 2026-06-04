@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "aegis_service",
+    "aegis_tray",
+    "aegis_scanner",
+    "aegis_sandbox",
+    "aegis_hook"
+]
+resolver = "2"

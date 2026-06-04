@@ -1,0 +1,38 @@
+# Aegis Antivirus - Default Configuration Settings
+
+[general]
+# Offline first mode verification (true means strictly offline, no community hash updates over HTTP)
+offline_mode = true
+# Log warnings to Event Viewer or local file
+log_to_file = true
+log_path = "C:\\ProgramData\\Aegis\\logs\\security.log"
+
+[heuristics]
+# Probability threshold for local AI tree model to flag a process/file as threat
+blocking_threshold = 70.0
+# Suspicious actions threshold (triggers sandbox execution)
+suspicious_threshold = 40.0
+
+[deception]
+# Bait resources deployed automatically
+enable_mutex_bait = true
+enable_registry_bait = true
+enable_lsass_decoy = true
+honey_tokens_count = 7
+
+[anti_ransomware]
+# Protect against rapid mass modifications
+enable_usn_monitor = true
+max_consecutive_file_writes = 3
+cooldown_ms = 1000
+vss_backup_on_threat = true
+
+[firewall]
+# Intercept network packets
+enable_windivert = true
+# ISO country codes to block outbound connections
+blocked_destinations = ["CN", "RU", "KP"]
+# Detect periodical C2 beaconing connections
+enable_beacon_detection = true
+# Beacon limit (connections per minute)
+beacon_max_frequency = 12

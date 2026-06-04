@@ -1,0 +1,1 @@
+{"rustc":3948038958706127854,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[3605981442814366586,"build_script_build",false,16494797804753713185]],"local":[{"RerunIfChanged":{"output":"release\\build\\glutin_wgl_sys-bb7a7265850b6ac7\\output","paths":["build.rs"]}}],"rustflags":[],"config":0,"compile_kind":0}

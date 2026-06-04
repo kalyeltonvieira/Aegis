@@ -1,0 +1,11 @@
+D:\AEGIS\target\release\deps\accesskit_consumer-62f6f72fc9de72c0.d: D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.15.2\src\lib.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.15.2\src\tree.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.15.2\src\node.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.15.2\src\iterators.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.15.2\src\text.rs
+
+D:\AEGIS\target\release\deps\libaccesskit_consumer-62f6f72fc9de72c0.rlib: D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.15.2\src\lib.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.15.2\src\tree.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.15.2\src\node.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.15.2\src\iterators.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.15.2\src\text.rs
+
+D:\AEGIS\target\release\deps\libaccesskit_consumer-62f6f72fc9de72c0.rmeta: D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.15.2\src\lib.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.15.2\src\tree.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.15.2\src\node.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.15.2\src\iterators.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.15.2\src\text.rs
+
+D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.15.2\src\lib.rs:
+D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.15.2\src\tree.rs:
+D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.15.2\src\node.rs:
+D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.15.2\src\iterators.rs:
+D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_consumer-0.15.2\src\text.rs:

@@ -1,0 +1,84 @@
+;
+; Aegis Antivirus Minifilter Driver INF
+;
+
+[Version]
+Signature   = "$Windows NT$"
+Class       = "ActivityMonitor"                         ; This is the class for Activity Monitors
+ClassGuid   = {b1d1a6fe-b580-470a-8512-d12754a03842}    ; Class GUID for Activity Monitors
+Provider    = %ProviderString%
+DriverVer   = 06/03/2026,1.0.0.0
+CatalogFile = aegis_driver.cat
+PnpDeviceFilter = 1
+
+[DestinationDirs]
+DefaultDestDir          = 12
+Aegis.DriverFiles       = 12            ; %windir%\system32\drivers
+
+[SourceDisksNames]
+1 = %DiskId1%,,,
+
+[SourceDisksFiles]
+aegis_driver.sys = 1,,
+
+;;
+;; Default install sections
+;;
+
+[DefaultInstall.NTamd64]
+OptionDesc          = %ServiceDescription%
+CopyFiles           = Aegis.DriverFiles
+
+[DefaultInstall.NTamd64.Services]
+AddService          = %ServiceName%,,Aegis.Service
+
+;;
+;; Default uninstall sections
+;;
+
+[DefaultUninstall.NTamd64]
+DelFiles   = Aegis.DriverFiles
+
+[DefaultUninstall.NTamd64.Services]
+DelService = %ServiceName%,0x200      ; Flags; SPSVCINST_STOPSERVICE
+
+;;
+;; Services Section
+;;
+
+[Aegis.Service]
+DisplayName      = %ServiceName%
+Description      = %ServiceDescription%
+ServiceType      = 2                            ; SERVICE_FILE_SYSTEM_DRIVER
+StartType        = 3                            ; SERVICE_DEMAND_START
+ErrorControl     = 1                            ; SERVICE_ERROR_NORMAL
+LoadOrderGroup   = "FSFilter Activity Monitor"
+Dependencies     = "FltMgr"
+AddReg           = Aegis.AddRegistry
+
+[Aegis.AddRegistry]
+HKR,,"SupportedFeatures",0x00010001,0x3
+HKR,"Instances","DefaultInstance",0x00000000,%DefaultInstance%
+HKR,"Instances\"%Instance1.Name%,"Altitude",0x00000000,%Instance1.Altitude%
+HKR,"Instances\"%Instance1.Name%,"Flags",0x00010001,%Instance1.Flags%
+
+;;
+;; Copy Files
+;;
+
+[Aegis.DriverFiles]
+aegis_driver.sys
+
+;;
+;; String Definitions
+;;
+
+[Strings]
+ProviderString     = "Aegis Antivirus Project"
+ServiceName        = "AegisDriver"
+ServiceDescription = "Aegis Antivirus Real-time Security Minifilter"
+DefaultInstance    = "Aegis Instance"
+Instance1.Name     = "Aegis Instance"
+Instance1.Altitude = "320785"                   ; FSFilter Activity Monitor Altitude Range
+Instance1.Flags    = 0x0                        ; Suppress automatic attachment
+DiskId1            = "Aegis Driver Installation Disk"

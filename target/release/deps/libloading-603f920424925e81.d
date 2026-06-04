@@ -1,0 +1,13 @@
+D:\AEGIS\target\release\deps\libloading-603f920424925e81.d: D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\lib.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\changelog.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\os\mod.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\os\windows\mod.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\util.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\error.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\safe.rs
+
+D:\AEGIS\target\release\deps\liblibloading-603f920424925e81.rlib: D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\lib.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\changelog.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\os\mod.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\os\windows\mod.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\util.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\error.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\safe.rs
+
+D:\AEGIS\target\release\deps\liblibloading-603f920424925e81.rmeta: D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\lib.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\changelog.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\os\mod.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\os\windows\mod.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\util.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\error.rs D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\safe.rs
+
+D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\lib.rs:
+D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\changelog.rs:
+D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\os\mod.rs:
+D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\os\windows\mod.rs:
+D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\util.rs:
+D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\error.rs:
+D:\Rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libloading-0.7.4\src\safe.rs:
